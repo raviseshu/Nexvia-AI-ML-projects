@@ -1,0 +1,11 @@
+path: data/raw/bdd100k
+train: images/train
+val: images/val
+
+names:
+  0: pedestrian
+  1: car
+  2: truck
+  3: bus
+  4: motorcycle
+  5: bicycle

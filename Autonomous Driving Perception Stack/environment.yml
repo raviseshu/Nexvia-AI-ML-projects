@@ -1,0 +1,24 @@
+name: ad-perception
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pytorch
+  - torchvision
+  - opencv
+  - numpy
+  - pandas
+  - matplotlib
+  - seaborn
+  - tqdm
+  - pyyaml
+  - jupyterlab
+  - pip
+  - pip:
+      - ultralytics
+      - onnx
+      - onnxruntime
+      - wandb
+      - pytest

@@ -1,0 +1,8 @@
+project: fraud_detection
+provider: local
+offline_store:
+  type: file
+online_store:
+  type: sqlite
+  path: data/online_store.db
+entity_serialization_version: 2

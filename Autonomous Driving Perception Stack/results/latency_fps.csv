@@ -1,0 +1,4 @@
+model,map50,map50_95,precision,recall
+yolo_best.pt,,,
+yolo_best.onnx,,
+yolo_best.engine,,

@@ -1,0 +1,12 @@
+tracker: bytetrack
+conf_threshold: 0.25
+iou_threshold: 0.45
+max_age: 30
+min_hits: 3
+track_classes:
+  - pedestrian
+  - car
+  - truck
+  - bus
+  - motorcycle
+  - bicycle

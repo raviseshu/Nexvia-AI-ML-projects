@@ -1,0 +1,21 @@
+# Planned CARLA + ROS 2 configuration.
+carla:
+  host: localhost
+  port: 2000
+  map: Town10HD
+  weather: ClearNoon
+
+camera:
+  image_width: 640
+  image_height: 360
+  fov: 90
+  sensor_tick: 0.05
+
+ros2:
+  image_topic: /carla/ego_vehicle/rgb_front/image
+  detection_topic: /perception/detections
+  track_topic: /perception/tracks
+  lane_topic: /perception/lane_mask
+  depth_topic: /perception/depth
+  distance_topic: /perception/object_distances
+  control_topic: /vehicle/control_cmd

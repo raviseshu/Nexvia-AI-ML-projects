@@ -1,0 +1,6 @@
+reference_data: data/processed/reference_features.parquet
+current_data: data/processed/current_features.parquet
+report_path: monitoring/reports/drift_report.html
+drift_threshold: 0.2
+missing_value_threshold: 0.05
+retraining_trigger_file: monitoring/retrain_trigger.json

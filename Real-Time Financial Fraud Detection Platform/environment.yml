@@ -1,0 +1,27 @@
+name: fraud-detection
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pandas
+  - numpy
+  - scikit-learn
+  - matplotlib
+  - seaborn
+  - pyyaml
+  - jupyterlab
+  - pip
+  - pip:
+      - xgboost
+      - torch
+      - torch-geometric
+      - feast
+      - kafka-python-ng
+      - fastapi
+      - "uvicorn[standard]"
+      - pydantic
+      - mlflow
+      - evidently
+      - streamlit
+      - pytest
+      - httpx

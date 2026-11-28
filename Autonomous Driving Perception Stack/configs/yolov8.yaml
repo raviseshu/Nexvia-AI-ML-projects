@@ -1,0 +1,12 @@
+# YOLO training configuration
+model: yolov8n.pt
+data: configs/bdd100k.yaml
+epochs: 30
+imgsz: 640
+batch: 16
+workers: 4
+optimizer: AdamW
+lr0: 0.001
+patience: 10
+project: aiml04-autonomous-driving-perception
+name: yolo_bdd100k
